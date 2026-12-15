@@ -61,7 +61,7 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/cfyes/ipv4.txt,https://bestcf.pages.dev/xinyitang3/ipv4.txt,"
+DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/cfyes/ipv4.txt,https://bestcf.pages.dev/xinyitang3/ipv4.txt,https://cf.junzhen.qzz.io/best_ips_bj.txt"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
