@@ -61,7 +61,7 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/gslege/US.txt,https://bestcf.pages.dev/tiancheng2/us.txt,https://bestcf.pages.dev/tiancheng/us.txt"
+DEFAULT_OPTIMAL_API = "https://raw.githubusercontent.com/Senflare/Senflare-IP/refs/heads/main/IPlist-Pro.txt,https://raw.githubusercontent.com/JieChaoCC/cf-ip-auto/refs/heads/main/data/ipapi.txt,https://bestcf.pages.dev/ircf/ipv4.txt,https://bestcf.pages.dev/nirevil/ipv4.txt"
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
