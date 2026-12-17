@@ -61,45 +61,34 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/cfyes/ipv4.txt,https://bestcf.pages.dev/xinyitang3/ipv4.txt,https://cf.junzhen.qzz.io/best_ips_bj.txt"
-
+DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/cfyes/ipv4.txt,https://bestcf.pages.dev/xinyitang3/ipv4.txt,https://bestcf.pages.dev/gslege/US.txt"
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
-    "cdn.204910.best:443",
-    "cf.vvhan.com:443",
-    "cdn.ctn32.us.kg:443",
-    "ali.nonull.pp.ua:443",
-    "www.wuduanyun.com:443",
-    "saas.072159.xyz:443",
-    "idc.urkeji.com:443",
-    "api.gzcrtw.com:443",
-    "cdn.667891.xyz:443",
-    "cf.877774.xyz:443",
-    "cf.xreak.top:443",
-    "auto.dolby.dpdns.org:443",
-    "cf.3666888.xyz:443",
-    "vps.cheng2001.top:443",
-    "bbs.alipansou.com:443",
-    "baota.us.kg:443",
-    "dnew.cc:443",
-    "op.chinwa.eu.cc:443",
-    "saas.sin.fan:443",
-    "cf.nyanya.moe:443",
+    "www.visa.com.sg:443",
+    "mskcc.org:443",
+    "www.visa.com.au:443",
+    "cf.0sm.com:443",
+    "www.visa.com.hk:443",
+    "www.mediafire.com:443",
+    "chrono24.com:443",
+    "store.ubisoft.com:443",
+    "shen6011.pages.dev:443",
+    "cf.drxian.dpdns.org:443",
+    "rocketreach.co:443",
+    "mogas.com:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
-    "cdn.204910.best:8443",
-    "cdn.ctn32.us.kg:8443",
-    "saas.sin.fan:8443",
-    "cf.nyanya.moe:8443",
-    "www.wuduanyun.com:8443",
-    "cf.877774.xyz:8443",
-    "jellyfin.roddy.eu.cc:8443",
-    "dnew.cc:8443",
-    "cf.vvhan.com:8443",
-    "op.chinwa.eu.cc:8443",
+   "pubs.acs.org:8443",
+    "www.mediafire.com:8443",
+    "www.visa.com.tw:8443",
+    "mail.murata.com:8443",
+    "go1.dematic.com:8443",
+    "page.mercer.com:8443",
+    "www.visa.com.sg:8443",
+    "www.speedtest.net:8443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
